@@ -1,5 +1,3 @@
-(THIS ARTICLE IS INCOMPLETE)
-
 This page provides an overview on the usage and functionality of the available preprocessor directives in MCSharp. See [this](https://http.cat/404) page to learn how to read the syntax definitions.
 
 Preprocessor directives are not actual code that the program executes. Instead, they are instructions for the preprocessor, the piece of the compiler that analyzes and cleans up the source code for further processing. Preprocessor directives allow you to modify the behaviour of the preprocessor, telling it if it should ignore certain pieces of code or replace one string of characters with another one. MCSharp supports the following preprocessor directives.
